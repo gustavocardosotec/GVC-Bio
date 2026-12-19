@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /super-admin
+Disallow: /login
+Disallow: /auth/
+Disallow: /api/
+Disallow: /d/
+Disallow: /*/admin
+
+Sitemap: https://gvc-bio.vercel.app/sitemap.xml

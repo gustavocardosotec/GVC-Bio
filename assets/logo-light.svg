@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- janela de navegador -->
+  <rect x="86" y="120" width="340" height="272" rx="34" fill="none" stroke="#0f1b33" stroke-width="22"/>
+  <line x1="86" y1="182" x2="426" y2="182" stroke="#0f1b33" stroke-width="18"/>
+  <circle cx="132" cy="151" r="8" fill="#fdb827"/>
+  <circle cx="160" cy="151" r="8" fill="#f5521e"/>
+  <circle cx="188" cy="151" r="8" fill="#0f1b33"/>
+  <!-- G -->
+  <path d="M 306 244 A 56 56 0 1 0 312 312 L 312 288 L 266 288" fill="none" stroke="#fdb827" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- cursor -->
+  <polygon points="330,300 330,376 351,357 367,396 387,388 371,350 400,348" fill="#f5521e" stroke="#ffffff" stroke-width="10" stroke-linejoin="round"/>
+</svg>
