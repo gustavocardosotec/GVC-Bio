@@ -48,6 +48,6 @@ Sintaxe feita por: [**Claude**](https://www.anthropic.com/claude) (Anthropic).
 ## ⚖️ Direitos
 
 Criação, conteúdo, logo e marca: Gustavo Vicente Cardoso.
-© 2026 Gustavo Vicente Cardoso, GVC Bio · Todos os direitos reservados.
+© 2027 Gustavo Vicente Cardoso, GVC Bio · Todos os direitos reservados.
 
 ⚠️ Este repositório é público apenas para visualização. Não é permitido copiar, modificar, redistribuir ou usar o código, as imagens, a logo ou o nome da marca, no todo ou em parte, sem autorização por escrito do autor.
